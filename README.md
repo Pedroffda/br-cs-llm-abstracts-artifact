@@ -1,7 +1,7 @@
 # Measuring LLM-Assisted Writing in Brazilian Computer Science Abstracts (Anonymous Artifact)
 
 This anonymous artifact accompanies the ACL Rolling Review (ARR) submission:
-**"How Much of Brazilian Computer Science Is Written with LLMs? Evidence from 35,000 Bilingual Abstracts"**.
+**"How Much of Brazilian Computer Science Is Written with LLMs? Evidence from Bilingual Abstracts"**.
 
 ## Repository Structure
 
