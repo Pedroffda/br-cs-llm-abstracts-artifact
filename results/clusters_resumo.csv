@@ -1,0 +1,21 @@
+idioma,cluster,rotulo,n,n_base,n_recente,pct_base,pct_recente,excesso_pp,termos
+en,5,Dados / pesquisa (geral),13350,2311,2723,2.5530073561228903,21.116415717958134,18.563408361835243,data information research it are users user from
+en,6,Software / engenharia,6855,1119,1067,2.5022341376228776,17.150890346766634,14.648656209143757,software development we code projects developers are engineering
+en,2,Redes / IoT,7288,1187,1325,2.611625947767481,16.30188679245283,13.690260844685348,network iot networks devices internet data service cloud
+en,7,Aprendizado de máquina,7578,1197,2566,2.172096908939014,15.471551052221354,13.299454143282341,learning data machine models classification model we performance
+en,0,Imagens / visão,6740,1215,1343,1.5637860082304527,14.072970960536113,12.50918495230566,images image segmentation method using neural we accuracy
+en,1,Educação,7395,1066,1770,2.25140712945591,14.237288135593221,11.985881006137312,students teaching education learning educational school programming student
+en,3,LLMs / linguagem,4252,442,2184,3.167420814479638,14.880952380952381,11.713531566472742,language models portuguese llms we text large natural
+en,4,Desempenho / sistemas,5852,729,1265,2.194787379972565,9.881422924901186,7.68663554492862,performance energy time applications we memory hardware execution
+en,8,Jogos,2734,524,852,2.6717557251908395,8.098591549295776,5.426835824104935,game games educational digital development learning students was
+en,9,Algoritmos / teoria,8577,1455,1300,1.2371134020618557,5.538461538461538,4.3013481363996835,we algorithm problem are algorithms be which proposed
+pt,5,Software / engenharia,6266,912,1022,1.7543859649122806,17.61252446183953,15.858138496927248,software desenvolvimento sistema foi trabalho projeto processo usuários
+pt,2,Educação,8231,1459,1659,5.071967100753941,20.795660036166367,15.723692935412426,ensino aprendizagem alunos estudantes educação programação computação professores
+pt,6,Dados / pesquisa (geral),6234,1210,1142,4.049586776859504,19.264448336252187,15.214861559392684,dados pesquisa das informação sobre análise estudo objetivo
+pt,0,IA / LLMs,1628,98,996,6.122448979591836,21.184738955823292,15.062289976231458,ia inteligência artificial generativa sobre uso ética artigo
+pt,7,Jogos / design,2074,388,680,2.8350515463917527,16.61764705882353,13.782595512431776,jogo jogos desenvolvimento digitais ensino design objetivo aprendizagem
+pt,3,Redes / IoT,3065,502,630,1.7928286852589643,12.380952380952381,10.588123695693417,rede redes iot internet dispositivos dados segurança das
+pt,1,Imagens / classificação,4473,658,1584,3.0395136778115504,9.406565656565656,6.367051978754105,imagens modelos classificação dados modelo resultados acurácia detecção
+pt,4,Algoritmos / teoria,2216,378,245,1.5873015873015872,6.122448979591836,4.535147392290249,algoritmo problema algoritmos trabalho neste grafos são método
+pt,9,Desempenho / sistemas,2106,276,561,2.536231884057971,6.417112299465241,3.8808804154072702,desempenho execução aplicações tempo trabalho processamento dados nuvem
+pt,8,Espanhol (ruído),421,69,123,2.898550724637681,6.504065040650407,3.6055143160127257,la en el los un del una con

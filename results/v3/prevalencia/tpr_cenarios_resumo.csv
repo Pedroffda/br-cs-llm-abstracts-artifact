@@ -1,0 +1,81 @@
+detector,idioma,cenario_tpr,descricao,limiar_real,fpr_pre,tpr_Lreal
+xlmr_s45,en,melhor,Melhor gerador (opus),4.391400456428525,0.05,0.84
+xlmr_s45,en,opus,Claude Opus (inédito),4.391400456428525,0.05,0.84
+xlmr_s45,en,media_v3,Média dos 5 geradores v3 (peso igual),4.391400456428525,0.05,0.768
+xlmr_s45,en,pior_prop,Pior proprietário (gpt),4.391400456428525,0.05,0.7433333333333333
+xlmr_s45,en,pior,Pior gerador (qwen),4.391400456428525,0.05,0.7133333333333334
+xlmr_s45,pt,melhor,Melhor gerador (opus),4.415015482902526,0.05,0.8733333333333333
+xlmr_s45,pt,opus,Claude Opus (inédito),4.415015482902526,0.05,0.8733333333333333
+xlmr_s45,pt,media_v3,Média dos 5 geradores v3 (peso igual),4.415015482902526,0.05,0.6072739541160594
+xlmr_s45,pt,pior_prop,Pior proprietário (gpt4o),4.415015482902526,0.05,0.45
+xlmr_s45,pt,pior,Pior gerador (qwen),4.415015482902526,0.05,0.25333333333333335
+xlmr_ens,en,melhor,Melhor gerador (opus),3.8643228805065104,0.05,0.9
+xlmr_ens,en,opus,Claude Opus (inédito),3.8643228805065104,0.05,0.9
+xlmr_ens,en,media_v3,Média dos 5 geradores v3 (peso igual),3.8643228805065104,0.05,0.8
+xlmr_ens,en,pior_prop,Pior proprietário (gpt4o),3.8643228805065104,0.05,0.7533333333333333
+xlmr_ens,en,pior,Pior gerador (qwen),3.8643228805065104,0.05,0.7466666666666667
+xlmr_ens,pt,melhor,Melhor gerador (opus),4.14351350545883,0.05,0.9133333333333333
+xlmr_ens,pt,opus,Claude Opus (inédito),4.14351350545883,0.05,0.9133333333333333
+xlmr_ens,pt,media_v3,Média dos 5 geradores v3 (peso igual),4.14351350545883,0.05,0.6400377867746289
+xlmr_ens,pt,pior_prop,Pior proprietário (gpt4o),4.14351350545883,0.05,0.5033333333333333
+xlmr_ens,pt,pior,Pior gerador (qwen),4.14351350545883,0.05,0.2733333333333333
+tfidf-w,en,melhor,Melhor gerador (gemini),0.6970035205093187,0.05,0.86
+tfidf-w,en,opus,Claude Opus (inédito),0.6970035205093187,0.05,0.7266666666666667
+tfidf-w,en,media_v3,Média dos 5 geradores v3 (peso igual),0.6970035205093187,0.05,0.688
+tfidf-w,en,pior_prop,Pior proprietário (gpt),0.6970035205093187,0.05,0.6233333333333333
+tfidf-w,en,pior,Pior gerador (qwen),0.6970035205093187,0.05,0.62
+tfidf-w,pt,melhor,Melhor gerador (gemini),0.7011666941739194,0.05,0.8466666666666667
+tfidf-w,pt,opus,Claude Opus (inédito),0.7011666941739194,0.05,0.8
+tfidf-w,pt,media_v3,Média dos 5 geradores v3 (peso igual),0.7011666941739194,0.05,0.5415546558704454
+tfidf-w,pt,pior_prop,Pior proprietário (gpt4o),0.7011666941739194,0.05,0.31666666666666665
+tfidf-w,pt,pior,Pior gerador (qwen),0.7011666941739194,0.05,0.15333333333333332
+tfidf-media,en,melhor,Melhor gerador (gemini),0.690014995475193,0.05,0.8566666666666667
+tfidf-media,en,opus,Claude Opus (inédito),0.690014995475193,0.05,0.72
+tfidf-media,en,media_v3,Média dos 5 geradores v3 (peso igual),0.690014995475193,0.05,0.6633333333333333
+tfidf-media,en,pior_prop,Pior proprietário (gpt),0.690014995475193,0.05,0.59
+tfidf-media,en,pior,Pior gerador (qwen),0.690014995475193,0.05,0.5666666666666667
+tfidf-media,pt,melhor,Melhor gerador (gemini),0.6710173985282619,0.05,0.8366666666666667
+tfidf-media,pt,opus,Claude Opus (inédito),0.6710173985282619,0.05,0.7733333333333333
+tfidf-media,pt,media_v3,Média dos 5 geradores v3 (peso igual),0.6710173985282619,0.05,0.539697705802969
+tfidf-media,pt,pior_prop,Pior proprietário (gpt4o),0.6710173985282619,0.05,0.33
+tfidf-media,pt,pior,Pior gerador (qwen),0.6710173985282619,0.05,0.12333333333333334
+xlmr_s42,en,melhor,Melhor gerador (opus),5.915222215652466,0.05,0.8133333333333334
+xlmr_s42,en,opus,Claude Opus (inédito),5.915222215652466,0.05,0.8133333333333334
+xlmr_s42,en,media_v3,Média dos 5 geradores v3 (peso igual),5.915222215652466,0.05,0.7533333333333333
+xlmr_s42,en,pior_prop,Pior proprietário (gpt4o),5.915222215652466,0.05,0.75
+xlmr_s42,en,pior,Pior gerador (qwen),5.915222215652466,0.05,0.7033333333333334
+xlmr_s42,pt,melhor,Melhor gerador (opus),5.826494717597961,0.05,0.8333333333333334
+xlmr_s42,pt,opus,Claude Opus (inédito),5.826494717597961,0.05,0.8333333333333334
+xlmr_s42,pt,media_v3,Média dos 5 geradores v3 (peso igual),5.826494717597961,0.05,0.6091309041835358
+xlmr_s42,pt,pior_prop,Pior proprietário (gpt4o),5.826494717597961,0.05,0.44333333333333336
+xlmr_s42,pt,pior,Pior gerador (qwen),5.826494717597961,0.05,0.28
+xlmr_s43,en,melhor,Melhor gerador (opus),3.5398242831230164,0.05,0.8933333333333333
+xlmr_s43,en,opus,Claude Opus (inédito),3.5398242831230164,0.05,0.8933333333333333
+xlmr_s43,en,media_v3,Média dos 5 geradores v3 (peso igual),3.5398242831230164,0.05,0.7606666666666666
+xlmr_s43,en,pior_prop,Pior proprietário (gpt4o),3.5398242831230164,0.05,0.73
+xlmr_s43,en,pior,Pior gerador (qwen),3.5398242831230164,0.05,0.68
+xlmr_s43,pt,melhor,Melhor gerador (opus),3.876837348937987,0.05,0.88
+xlmr_s43,pt,opus,Claude Opus (inédito),3.876837348937987,0.05,0.88
+xlmr_s43,pt,media_v3,Média dos 5 geradores v3 (peso igual),3.876837348937987,0.05,0.613225371120108
+xlmr_s43,pt,pior_prop,Pior proprietário (gpt4o),3.876837348937987,0.05,0.49
+xlmr_s43,pt,pior,Pior gerador (qwen),3.876837348937987,0.05,0.2633333333333333
+xlmr_s44,en,melhor,Melhor gerador (opus),3.0197525501251192,0.05,0.84
+xlmr_s44,en,opus,Claude Opus (inédito),3.0197525501251192,0.05,0.84
+xlmr_s44,en,media_v3,Média dos 5 geradores v3 (peso igual),3.0197525501251192,0.05,0.7426666666666667
+xlmr_s44,en,pior_prop,Pior proprietário (gpt),3.0197525501251192,0.05,0.6966666666666667
+xlmr_s44,en,pior,Pior gerador (gpt),3.0197525501251192,0.05,0.6966666666666667
+xlmr_s44,pt,melhor,Melhor gerador (opus),3.625183618068695,0.05,0.8666666666666667
+xlmr_s44,pt,opus,Claude Opus (inédito),3.625183618068695,0.05,0.8666666666666667
+xlmr_s44,pt,media_v3,Média dos 5 geradores v3 (peso igual),3.625183618068695,0.05,0.6099865047233468
+xlmr_s44,pt,pior_prop,Pior proprietário (gpt4o),3.625183618068695,0.05,0.4866666666666667
+xlmr_s44,pt,pior,Pior gerador (qwen),3.625183618068695,0.05,0.28
+xlmr_s46,en,melhor,Melhor gerador (opus),3.853040933609009,0.05,0.8066666666666666
+xlmr_s46,en,opus,Claude Opus (inédito),3.853040933609009,0.05,0.8066666666666666
+xlmr_s46,en,media_v3,Média dos 5 geradores v3 (peso igual),3.853040933609009,0.05,0.7246666666666667
+xlmr_s46,en,pior_prop,Pior proprietário (gpt4o),3.853040933609009,0.05,0.7
+xlmr_s46,en,pior,Pior gerador (qwen),3.853040933609009,0.05,0.6766666666666666
+xlmr_s46,pt,melhor,Melhor gerador (opus),3.5196320056915282,0.05,0.8333333333333334
+xlmr_s46,pt,opus,Claude Opus (inédito),3.5196320056915282,0.05,0.8333333333333334
+xlmr_s46,pt,media_v3,Média dos 5 geradores v3 (peso igual),3.5196320056915282,0.05,0.5998434547908232
+xlmr_s46,pt,pior_prop,Pior proprietário (gpt4o),3.5196320056915282,0.05,0.51
+xlmr_s46,pt,pior,Pior gerador (qwen),3.5196320056915282,0.05,0.26
